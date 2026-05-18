@@ -77,4 +77,4 @@ python app/main.py
 
 - `installer/InnoSetup.iss`
 
-编译完成后即可得到 Windows 安装程序。
+编译完成后即可得到 Windows 安装程序。也可以直接使用在Release中的安装包，双击运行使用，无需安装。
